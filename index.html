@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <title>Семечки во дворе</title>
+  
+  <style>html,body{touch-action:none;overscroll-behavior:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent;background:#2a1f3d;width:100%;height:100%;margin:0;padding:0;overflow:hidden}#game{touch-action:none;position:fixed;inset:0;overflow:hidden}#game canvas{touch-action:none;outline:none;display:block}#boot{z-index:2;justify-content:center;align-items:center;display:flex;position:fixed;inset:0}#boot i{background:#2b2622;border-radius:50%/60% 60% 40% 40%;width:28px;height:40px;animation:.8s ease-in-out infinite alternate b;box-shadow:inset 5px 0 #6d655d}@keyframes b{0%{transform:rotate(-12deg)scale(.9)}to{transform:rotate(12deg)scale(1.05)}}</style>
+  <script type="module" crossorigin src="./assets/index-BZPo-VCW.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DnJbNlY9.css">
+</head>
+<body>
+  <div id="boot"><i></i></div>
+  <script>(function(){var T=["Игра не загрузилась. Проверь интернет и попробуй ещё раз.","Попробовать ещё раз"];var done=false;function fail(){var b=document.getElementById('boot');if(done||!b||b.getAttribute('data-run'))return;done=true;var l=T;b.innerHTML='';b.style.cssText+=';flex-direction:column;gap:16px;padding:24px;text-align:center;color:#fff4e2;font:600 18px/1.35 sans-serif';var m=document.createElement('div');m.textContent=l[0];var k=document.createElement('button');k.textContent=l[1];k.style.cssText='font:700 17px sans-serif;padding:12px 20px;border:0;border-radius:14px;background:#ffd76a;color:#2b2238';k.onclick=function(){location.reload()};b.append(m,k)}addEventListener('error',function(e){var s=e.target;if(s&&s.tagName==='SCRIPT'&&s.type==='module')fail()},true);setTimeout(fail,30000)})();</script>
+  <div id="game"></div>
+</body>
+</html>
